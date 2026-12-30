@@ -260,7 +260,7 @@ numConsecutiveRecovery=5
 #0x3:    ChiThermalLevelThermalHurt
 #0x4:    ChiThermalLevelMid             //default
 #0x5:    ChiThermalLevelHigh            //means only use third party FD
-FDAlgorithmShiftThreshold=0x4
+FDAlgorithmShiftThreshold=0x0
 
 #slow motion thread num
 OperationMode2ThreadNum=1:3
